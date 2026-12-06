@@ -1,0 +1,20 @@
+{
+  "name": "sea_g2p",
+  "package": "sea-g2p",
+  "version": "1.0.0",
+  "title": "مكتبة sea_g2p — مكتبة sea_g2p للغة APL للغة APL",
+  "description": "مكتبة sea_g2p للغة APL. كلمات عربية للغة APL تلف حزمة sea_g2p.",
+  "entry": "sea_g2p_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sea-g2p"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sea_g2p"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sea_g2p"
+}
